@@ -1,0 +1,16 @@
+The code you understand is below:
+```code_understanding
+$understanding_code$
+```
+The roughly description of the code is below:
+```algorithm_description
+$algorithm_description$.
+```
+
+You task is:
+1, You should generate the Mathematical modeling of the code based on the code you understand and the description of the code.
+2, You should stress on the DOMAIN of variables.
+
+During your reconstructing, you should beware:
+1, You must renconstruct base on the original code and do not create any variables.
+2, You must conclude the model, and output the critical part.

@@ -1,0 +1,21 @@
+The code below is the original code:
+```original_code
+$original_code$
+```
+The code below is the optimized code:
+```optimized_code
+$optimized_code$
+```
+The result of the optimized code is same with original code.
+
+Your task is:
+1, Read the two codes carefully.
+2, Find the possible improvement which may futuer speedup the optimized code.
+
+During the analysis process, you should follow the rules:
+1, The output should contain the improvements and the exact location.
+2, You should find the possible improvements based on the original code and optimized code.
+
+When generating the possible improvements, you should follow the rules below:
+1, The output format should be start with ```improvements and end with ```.
+2, The improvements should be listed line by line.

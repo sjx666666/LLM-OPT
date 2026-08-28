@@ -1,0 +1,27 @@
+The code below is original code.
+```python
+$original_code$
+```
+
+The code below is optimized code.
+```python
+$optimized_code$
+```
+
+The optimized points are as follow.
+```optimized_points
+$optimized_points$
+```
+
+Your task is:
+1, Analyze the given optimized code, original code and optimized points.
+2, Based on the optimized code and optimized points, conclude the optimized points to at most 6 points.
+
+During the fixing process, you should follow the rules below:
+1, You should strictly follow the original optimized points and do not create extra points.
+2, The processing of conclusion should base on the correlation.
+3, You are not allow to neglect any optimized points.
+4, If any optimized point is irrelevant to the optimized code, you can neglect it.
+
+The output should contain:
+1, new optimized points, follow the format: start with ```optimized_points and end with ```, you should list the points line by line.

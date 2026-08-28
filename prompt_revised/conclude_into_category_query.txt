@@ -1,0 +1,15 @@
+The optimization point is:
+$optimized_point$
+
+Your task is:
+1, Anaylze the category and the optimization point given.
+2, Decide which category optimzaiton point belong to.
+
+During the process, you should beware:
+1, You should output the category strictly according to the category given, cannot change any letters, uppercase or lowercase of the category name.
+2, You should only output the best revelant category.
+3, If there is no matched category, you should create a new concluded category using up to 10 words.
+4, You should output the format strictly like $category:Vectorization$, $category:Loop Reduce$ and etc.
+
+The output should contain:
+1, category the optimization point belong to.

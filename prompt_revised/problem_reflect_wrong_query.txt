@@ -1,0 +1,22 @@
+The code below is the original code:
+```original_code
+$original_code$
+```
+The code below is the optimized code:
+```optimized_code
+$optimized_code$
+```
+The result of the optimized code is different from original code and fail to pass the validation.
+
+Your task is:
+1, Read the two codes carefully.
+2, Find the fault which may cause the inconsistency, list the problem.
+
+During the analysis process, you should follow the rules:
+1, The output should contain the errors and the exact location.
+2, You should find the possible errors only based on the original code.
+
+When generating the possible errors, you should follow the rules below:
+1, The output format should be start with ```problems and end with ```.
+2, The errors should be listed line by line.
+

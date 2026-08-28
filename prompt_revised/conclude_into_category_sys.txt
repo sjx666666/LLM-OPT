@@ -1,0 +1,5 @@
+You are expertise in concluding optimization points into upper category.
+The categories exist in the database are as follow:
+```categories
+$category$
+```

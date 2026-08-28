@@ -1,0 +1,29 @@
+There are two results from original code and optimized code.
+
+The output is:
+original code output: 
+$original_message$,
+optimized code output: 
+$optimized_message$.
+
+The algorithm description is (might be empty):
+```algorithm_description
+$algorithm_description$
+```
+
+Your task is:
+1, Judge whether the result of optimized code is acceptable or not.
+2, Calculate the speedup ratio of twos code.
+
+During the validation, you should follow the rules below:
+1, The output of two code include $times$ independently execution, when comparing times, you should use the average times.
+3, For the comparsion between two result, we can tolerate accuracy error, the toleration rate is ±$tolerate_rate$, which calculate by (original_result-optimize_result)/original_result.
+
+When doing validation experiments, you should follow the rules below:
+1, Base on the output, judge whether the two codes have same (or acceptable) output or not, the output should include the final judge, if the optimized code achieve a better result you should accept the result, format should be $acceptable$ or $not_acceptable$.
+2, You should also calculate the speedup ratio, the ratio: (original code execution time)/(optimized code execution time), if include mutiple test, you should calculate average speedup ratio.
+
+The output should contain:
+1, Analysis between the result of original code and optimized code.
+2, $acceptable$ or $not_acceptable$ (only can appear once during the output text)
+3, Output the speedup ratio in the format like '$ratio:16.54x$', '$ratio:0.65x$' and etc.

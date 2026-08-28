@@ -1,0 +1,12 @@
+The optimized code output is: 
+```optimized_messages
+$optimized_message$
+```
+
+The mathematical modeling and domain are:
+```mathematical_modeling
+$mathematical_model$
+```
+
+Your task is:
+1, Judge whether the optimized code is feasible base on the optimize result.

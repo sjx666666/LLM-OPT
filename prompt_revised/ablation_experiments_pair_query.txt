@@ -1,0 +1,24 @@
+The code below is original code.
+```python
+$original_code$
+```
+The code below is optimized code.
+```python
+$optimized_code$
+```
+The optimized points is as follow:
+```optimized_points
+$optimized_point$
+```
+
+Your task is:
+1, Analyze the information given above.
+2, You should only use the optimized points: "$optimized_point1$" and "$optimized_point2$".
+
+During the analysis process, you should follow the rules:
+1, The elimnation of optimized point should base on the original code and consider optimized as reference.
+2, You should elimnate all the other optimized points.
+3, You are not allowed to change any path or parameters in the code.
+
+The output should contain:
+1. The new code after ablation experiment, start with ```python and end with ```

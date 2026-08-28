@@ -1,0 +1,23 @@
+The code below is python code.
+```python
+$original_code$
+```
+
+Your task is:
+1, Understand the core of the code, redescribe the code.
+2, Rewrite the original code or add some code comments base on your understanding.
+3, Judge whether the optimization target is Maximize or Minimize.
+
+The final output contain:
+1, algorithm description
+2, optimization target
+3, code you understand
+4, the bottleneck of the code
+
+During your understanding, you should follow the rules below:
+1, You must keep the code untouched, any content of the code should keep untouched,you are only allowed to add comments
+2, You understanding of the code should not in violation of original code comments.
+
+When generating the result, you should follow the rules below:
+1, Do not output [All remaining functions remain exactly the same as original],you should output code that can run independently, and keep the output's format same with code above.
+2, algorithm description, code you rewrite, Maximize or Minimize should follow the format: start with ```algorithm and end with ```, start with ```python and end with ```, start with ```target and end with ```,start with ```bottleneck and end with ``` respectively. (```algorithm should in same line)
