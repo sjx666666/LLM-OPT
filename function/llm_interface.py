@@ -13,7 +13,6 @@ def call_llm(sys_prompt, user_prompt, model_name=cfg.MODEL_NAME, api_key=cfg.API
     call llm and get result
     """
     gpt_interface = prx.Factory(model_name, api_key)  # initial the llm function
-    # gpt_interface = Factory("qwen3-max", "sk-5f3d6ab5443d453c881e21057743a481")
     gpt_interface.set_sys_conv(sys_prompt)
     gpt_interface.add_user_conv(user_prompt)  # set the prompt
     result = gpt_interface.predict()  # get the result
@@ -24,7 +23,6 @@ def call_llm_general(sys_prompt, user_prompt, model_name=cfg.MODEL_NAME, api_key
     call llm and get result
     """
     gpt_interface = prx.Factory(model_name, api_key)  # initial the llm function
-    # gpt_interface = Factory("qwen3-max", "sk-5f3d6ab5443d453c881e21057743a481")
     gpt_interface.set_sys_conv(sys_prompt)
     gpt_interface.add_user_conv(user_prompt)  # set the prompt
     result = gpt_interface.predict()  # get the result
